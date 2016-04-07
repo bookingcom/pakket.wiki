@@ -1,0 +1,1 @@
+Stefan Seifert (NINE) gave a talk about it, slides available [here](http://niner.name/talks/A%20look%20behind%20the%20curtains%20-%20module%20loading%20in%20Perl%206/).
