@@ -1,0 +1,1 @@
+* Portage overlays are covered briefly in the [Funtoo FAQ](http://www.funtoo.org/Funtoo_Linux_FAQ).
