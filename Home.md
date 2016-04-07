@@ -1,4 +1,4 @@
-Pkt has multiple parts:
+Pkt is composed of:
 * [Build](https://github.com/xsawyerx/pkt/blob/master/lib/Pkt/Builder.pm): builds artifact files.
 * [Bundle](https://github.com/xsawyerx/pkt/blob/master/lib/Pkt/Bundler.pm): creates files from them. (This should be optional.)
 * Distribution: copy over built packages to a repository (an HTTP mirror, an FTP, Git?).
