@@ -1,1 +1,1 @@
-Portage overlays are covered briefly in the [Funtoo FAQ](http://www.funtoo.org/Funtoo_Linux_FAQ) with more information somewhere in the [dev howto](http://www.funtoo.org/How_to_Dev) guide.
+Portage overlays are covered briefly in the [Funtoo FAQ](http://www.funtoo.org/Funtoo_Linux_FAQ) with more information somewhere in the [dev howto](http://www.funtoo.org/How_to_Dev) guide. The Funtoo portage is also available on [Github](https://github.com/funtoo/portage).
