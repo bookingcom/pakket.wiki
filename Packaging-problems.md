@@ -1,0 +1,1 @@
+* [ZMQ-LibZMQ](https://metacpan.org/release/ZMQ-LibZMQ4) does not include a META.yml/META.json.
